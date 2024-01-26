@@ -13,3 +13,7 @@
 **SL(5) ExFT Bianchi identities**
 
 [BI9](https://github.com/K1rux4/kgubarev-exftsugra-wiki/blob/main/BI9.tex)
+
+[BI8_FMNmunu_Bianchi_check](https://github.com/K1rux4/kgubarev-exftsugra-wiki/blob/main/BI8_FMNmunu_Bianchi_check.tex)
+
+[BI8_FMNmunu_internal_diffeomorphism_SL(5)xR](https://github.com/K1rux4/kgubarev-exftsugra-wiki/blob/main/BI8_FMNmunu_internal_diffeomorphism_SL(5)xR.tex)
