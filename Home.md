@@ -29,3 +29,7 @@
 [BI5_FMNmunu_Bianchi(external)_check](https://github.com/K1rux4/kgubarev-exftsugra-wiki/blob/main/BI5_FMNmunu_Bianchi(external)_check.tex)
 
 [BI4_Fmu_Bianchi(external)_check](https://github.com/K1rux4/kgubarev-exftsugra-wiki/blob/main/BI4_Fmu_Bianchi(external)_check.tex)
+
+**Bi-vector deformation in O(10,10) DFT**
+
+[Ricci_scalar_with_I_and_b](https://github.com/K1rux4/kgubarev-exftsugra-wiki/blob/main/Ricci_scalar_with_I_and_b.tex)
