@@ -25,3 +25,7 @@
 [BI6_FmuAB_Bianchi_check](https://github.com/K1rux4/kgubarev-exftsugra-wiki/blob/main/BI6_FmuAB_Bianchi_check.tex)
 
 [BI6_FmuAB_external_diffeomorphism_SL(5)xR](https://github.com/K1rux4/kgubarev-exftsugra-wiki/blob/main/BI6_FmuAB_external_diffeomorphism_SL(5)xR.tex)
+
+[BI5_FMNmunu_Bianchi(external)_check](https://github.com/K1rux4/kgubarev-exftsugra-wiki/blob/main/BI5_FMNmunu_Bianchi(external)_check.tex)
+
+[BI4_Fmu_Bianchi(external)_check](https://github.com/K1rux4/kgubarev-exftsugra-wiki/blob/main/BI4_Fmu_Bianchi(external)_check.tex)
