@@ -8,3 +8,8 @@
 **Mono-vector deformation in GL(5) symmetric theory**
 
 [GL(4)_flux_deformations](https://github.com/K1rux4/kgubarev-exftsugra-wiki/blob/main/GL(4)_flux_deformations.tex)
+
+
+**SL(5) ExFT Bianchi identities**
+
+[BI9](https://github.com/K1rux4/kgubarev-exftsugra-wiki/blob/main/BI9.tex)
